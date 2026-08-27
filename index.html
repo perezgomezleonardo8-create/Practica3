@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Práctica 3 - Tablas y div</title>
+</head>
+<body>
+
+    <div id="encabezado">
+        <h1>Mis tablas en HTML</h1>
+        <p>Alumno: Leonardo Pérez Gómez — Licenciatura en Sistemas Computacionales, UNACH</p>
+    </div>
+
+    <div id="navegacion">
+        <ul>
+            <li><a href="#horario">Ir a Horario</a></li>
+            <li><a href="#calificaciones">Ir a Calificaciones</a></li>
+            <li><a href="#libre">Ir a Tabla Libre</a></li>
+        </ul>
+    </div>
+
+    <div id="tablas">
+
+        <h2 id="horario">Horario Semanal</h2>
+        <table border="1">
+            <tr>
+                <th colspan="5">Mi Horario Escolar</th>
+            </tr>
+            <tr>
+                <th>Hora</th>
+                <th>Lunes</th>
+                <th>Martes</th>
+                <th>Miércoles</th>
+                <th>Jueves</th>
+            </tr>
+            <tr>
+                <td>08:00 - 10:00</td>
+                <td>Prog. Web</td>
+                <td>Bases de Datos</td>
+                <td>Prog. Web</td>
+                <td>Redes</td>
+            </tr>
+            <tr>
+                <td>10:00 - 12:00</td>
+                <td>Matemáticas</td>
+                <td>Inglés</td>
+                <td>Matemáticas</td>
+                <td>Prog. Web</td>
+            </tr>
+            <tr>
+                <td>12:00 - 14:00</td>
+                <td>Sistemas Op.</td>
+                <td>Sistemas Op.</td>
+                <td>Redes</td>
+                <td>Inglés</td>
+            </tr>
+        </table>
+
+        <br><hr><br>
+
+        <h2 id="calificaciones">Registro de Calificaciones</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Materia</th>
+                    <th>Parcial 1</th>
+                    <th>Parcial 2</th>
+                    <th>Parcial 3</th>
+                    <th>Promedio</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Programación Web</td>
+                    <td>90</td>
+                    <td>85</td>
+                    <td>95</td>
+                    <td>90</td>
+                </tr>
+                <tr>
+                    <td>Bases de Datos</td>
+                    <td>80</td>
+                    <td>85</td>
+                    <td>90</td>
+                    <td>85</td>
+                </tr>
+                <tr>
+                    <td>Matemáticas</td>
+                    <td>75</td>
+                    <td>80</td>
+                    <td>85</td>
+                    <td>80</td>
+                </tr>
+                <tr>
+                    <td>Sistemas Operativos</td>
+                    <td>85</td>
+                    <td>85</td>
+                    <td>90</td>
+                    <td>86.6</td>
+                </tr>
+                <tr>
+                    <td>Redes</td>
+                    <td>90</td>
+                    <td>90</td>
+                    <td>90</td>
+                    <td>90</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4"><b>Promedio General</b></td>
+                    <td><b>86.3</b></td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <br><hr><br>
+
+        <h2 id="libre">Catálogo de Productos (Tabla Libre)</h2>
+        <table border="1">
+            <tr>
+                <th>Categoría</th>
+                <th>Producto</th>
+                <th>Precio</th>
+                <th>Disponibilidad</th>
+            </tr>
+            <tr>
+                <td rowspan="3">Componentes</td>
+                <td>Procesador Intel i7</td>
+                <td>$6,500</td>
+                <td>En existencia</td>
+            </tr>
+            <tr>
+                <td>Memoria RAM 16GB</td>
+                <td>$1,200</td>
+                <td>Agotado</td>
+            </tr>
+            <tr>
+                <td>Tarjeta de Video RTX 4060</td>
+                <td>$7,800</td>
+                <td>En existencia</td>
+            </tr>
+            <tr>
+                <td rowspan="2">Periféricos</td>
+                <td>Teclado Mecánico</td>
+                <td>$1,500</td>
+                <td>En existencia</td>
+            </tr>
+            <tr>
+                <td>Mouse Gamer</td>
+                <td>$850</td>
+                <td>En existencia</td>
+            </tr>
+        </table>
+
+    </div>
+
+    <div id="pie">
+        <p><b>Nombre Completo:</b> Leonardo Pérez Gómez</p>
+        <p><b>Carrera:</b> Licenciatura en Sistemas Computacionales (LSC)</p>
+        <p><b>Semestre:</b> 4to Semestre</p>
+        <p><b>Fecha de Entrega:</b> Agosto 2026</p>
+    </div>
+
+</body>
+</html>
